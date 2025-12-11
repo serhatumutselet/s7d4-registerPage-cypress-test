@@ -1,3 +1,4 @@
+//testcypress/e2e/register.cy.js
 const errorMessages = { ad: "Ad alanı boş bırakılamaz", soyad: "Soyad alanı boş bırakılamaz", email: "Email alanı boş bırakılamaz", password: "Password alanı boş bırakılamaz" }; 
 describe('Register Page', () => {
   beforeEach(() => {
